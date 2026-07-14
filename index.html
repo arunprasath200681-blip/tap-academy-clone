@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tap Academy | Get Full Stack Developer Course & Placements</title>
+  <meta name="description" content="Tap Academy offers Java and Python Full Stack Developer courses with unlimited placement drives. Learn using Augmented Reality animations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <p>🚀 Next Batch Starts Monday! Get Unlimited Placement Drives. <a href="#contact">Apply Now →</a></p>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo-link">
+        <!-- Logo SVG is white, fits perfectly on our deep-slate header background -->
+        <img src="assets/logo.svg" alt="Tap Academy Logo" class="logo-img" />
+      </a>
+      
+      <!-- Mobile Toggle -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul>
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#AR-learning">AR Training</a></li>
+          <li><a href="#placements">Placements</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact" class="nav-btn">Try For Free</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">🎓 100% Placement Assistance</div>
+        <h1 class="hero-title">
+          Unleash Your Potential With <span class="highlight">Unlimited Placement Drives</span>
+        </h1>
+        <p class="hero-subtitle">
+          Learn Full Stack Web Development and Data Science through the power of Augmented Reality animations. Join India's top tech academy in Bangalore.
+        </p>
+        <div class="hero-actions">
+          <a href="#courses" class="btn btn-primary">Explore Courses</a>
+          <a href="#contact" class="btn btn-secondary">Book Free Demo Class</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-stars">⭐⭐⭐⭐⭐ 4.8/5 Rating</div>
+          <p>Trusted by 75,000+ students across India</p>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-wrapper">
+          <!-- Overlapping interactive code/placement elements -->
+          <div class="floating-card card-placements">
+            <span class="card-icon">💼</span>
+            <div>
+              <h4>3,500+ Placed</h4>
+              <p>In top MNCs & startups</p>
+            </div>
+          </div>
+          <div class="floating-card card-packages">
+            <span class="card-icon">🚀</span>
+            <div>
+              <h4>₹35 LPA</h4>
+              <p>Highest package secured</p>
+            </div>
+          </div>
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=600&h=500&fit=crop" alt="Student learning at Tap Academy" class="hero-image" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Placement Stats Bar -->
+  <section class="stats-section">
+    <div class="stats-container">
+      <div class="stat-card">
+        <h3>3,500+</h3>
+        <p>Students Placed</p>
+      </div>
+      <div class="stat-card">
+        <h3>1,200+</h3>
+        <p>Hiring Partners</p>
+      </div>
+      <div class="stat-card">
+        <h3>₹35 LPA</h3>
+        <p>Highest Package</p>
+      </div>
+      <div class="stat-card">
+        <h3>95%</h3>
+        <p>Placement Rate</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hiring Partners Logo Strip -->
+  <section class="partners-section">
+    <div class="partners-container">
+      <p class="section-subtitle-small">OUR STUDENTS ARE PLACED AT</p>
+      <div class="marquee-track">
+        <div class="marquee-content">
+          <span>TCS</span>
+          <span>Wipro</span>
+          <span>Cognizant</span>
+          <span>Accenture</span>
+          <span>Capgemini</span>
+          <span>Infosys</span>
+          <span>Amazon</span>
+          <span>Tech Mahindra</span>
+          <span>Deloitte</span>
+          <span>TCS</span>
+          <span>Wipro</span>
+          <span>Cognizant</span>
+          <span>Accenture</span>
+          <span>Capgemini</span>
+          <span>Infosys</span>
+          <span>Amazon</span>
+          <span>Tech Mahindra</span>
+          <span>Deloitte</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section class="courses-section" id="courses">
+    <div class="courses-container">
+      <div class="section-header">
+        <span class="badge">Programs</span>
+        <h2>Our Job-Oriented Training Programs</h2>
+        <p>Designed by industry experts to transform you into a job-ready developer in 6 months.</p>
+      </div>
+
+      <div class="courses-grid">
+        <!-- Course 1: Java Full Stack -->
+        <div class="course-card">
+          <div class="course-badge">Best Seller</div>
+          <div class="course-header">
+            <h3>Java Full Stack Web Development</h3>
+            <span class="duration">📅 6 Months</span>
+          </div>
+          <p class="course-desc">Become a versatile developer. Master backend with Java, Spring Boot, Hibernate and frontend with React.</p>
+          <ul class="course-features">
+            <li>✅ Core Java, JEE, Hibernate & Spring Boot</li>
+            <li>✅ HTML5, CSS3, JavaScript, React & SQL</li>
+            <li>✅ 100+ Unlimited Placement Drives</li>
+            <li>✅ Live Project Training & Internship Cert</li>
+          </ul>
+          <div class="course-actions">
+            <a href="#contact" class="btn btn-primary-small">Enroll Now</a>
+            <a href="#contact" class="btn btn-outline-small">Download Syllabus</a>
+          </div>
+        </div>
+
+        <!-- Course 2: Python Full Stack -->
+        <div class="course-card">
+          <div class="course-badge badge-blue">Trending</div>
+          <div class="course-header">
+            <h3>Python Full Stack Web Development</h3>
+            <span class="duration">📅 6 Months</span>
+          </div>
+          <p class="course-desc">Fastest growing programming track. Build scale apps using Python, Django, REST APIs and modern React framework.</p>
+          <ul class="course-features">
+            <li>✅ Core Python, Advanced Python & Django</li>
+            <li>✅ HTML5, CSS3, JavaScript & React.js</li>
+            <li>✅ 100+ Unlimited Placement Drives</li>
+            <li>✅ DSA Practice & Coding Mock Tests</li>
+          </ul>
+          <div class="course-actions">
+            <a href="#contact" class="btn btn-primary-small">Enroll Now</a>
+            <a href="#contact" class="btn btn-outline-small">Download Syllabus</a>
+          </div>
+        </div>
+
+        <!-- Course 3: Data Science & Analytics -->
+        <div class="course-card">
+          <div class="course-badge badge-orange">High Demand</div>
+          <div class="course-header">
+            <h3>Data Analytics & Machine Learning</h3>
+            <span class="duration">📅 6 Months</span>
+          </div>
+          <p class="course-desc">Unlock data-driven decision making. Master Python libraries, SQL, PowerBI dashboarding and predictive models.</p>
+          <ul class="course-features">
+            <li>✅ NumPy, Pandas, Matplotlib & Seaborn</li>
+            <li>✅ Advanced SQL, Excel, and Power BI</li>
+            <li>✅ 100+ Unlimited Placement Drives</li>
+            <li>✅ Capstone projects on live real-world datasets</li>
+          </ul>
+          <div class="course-actions">
+            <a href="#contact" class="btn btn-primary-small">Enroll Now</a>
+            <a href="#contact" class="btn btn-outline-small">Download Syllabus</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Augmented Reality Feature Section -->
+  <section class="feature-ar" id="AR-learning">
+    <div class="ar-container">
+      <div class="ar-visual">
+        <img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?w=600&h=500&fit=crop" alt="AR Training representation" class="ar-image" />
+        <div class="ar-play-overlay">
+          <span>▶ Animated Concept Walkthroughs</span>
+        </div>
+      </div>
+      <div class="ar-content">
+        <span class="badge">Visual Learning</span>
+        <h2>Master Coding Concepts Easily with Augmented Reality Animations</h2>
+        <p>
+          At Tap Academy, we simplify complex subjects like Data Structures, Algorithms, and Object-Oriented Programming (OOPs) using interactive visual simulations and animated slides.
+        </p>
+        <div class="ar-points">
+          <div class="ar-point">
+            <h4>💡 High Recall Value</h4>
+            <p>Visual animations help store concepts in your long-term memory for interviews.</p>
+          </div>
+          <div class="ar-point">
+            <h4>🎯 Real-world Analogies</h4>
+            <p>We connect technical programming concepts to everyday examples.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="reviews">
+    <div class="testimonials-container">
+      <div class="section-header">
+        <span class="badge">Reviews</span>
+        <h2>What Our Alumni Say</h2>
+        <p>Read review responses from students who transformed their careers at Tap Academy.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="student-profile">
+            <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=60&h=60&fit=crop&crop=face" alt="Student Pic" />
+            <div>
+              <h4>Arjun Kumar</h4>
+              <p class="placed">Placed at Accenture (₹6.5 LPA)</p>
+            </div>
+          </div>
+          <p class="review-text">
+            "Tap Academy helped me make a career switch from mechanical engineering to IT. The animation-based teaching model made learning Core Java extremely simple. The placement support team got me unlimited drives until I got placed!"
+          </p>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="student-profile">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop&crop=face" alt="Student Pic" />
+            <div>
+              <h4>Pooja Rao</h4>
+              <p class="placed">Placed at Cognizant (₹5.2 LPA)</p>
+            </div>
+          </div>
+          <p class="review-text">
+            "The curriculum is well structured. They don't just teach coding, they make you solve real mock interviews and aptitude rounds. I recommend Tap Academy to anyone starting their coding journey from scratch."
+          </p>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="student-profile">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop&crop=face" alt="Student Pic" />
+            <div>
+              <h4>Vijay Sharma</h4>
+              <p class="placed">Placed at Wipro (₹4.8 LPA)</p>
+            </div>
+          </div>
+          <p class="review-text">
+            "The best part is unlimited drives. I attended 4 drives before getting selected at Wipro. The mentors are very friendly and clear doubts instantly. BTM layout campus is well equipped."
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact/Apply Section -->
+  <section class="contact-section" id="contact">
+    <div class="contact-container">
+      <div class="contact-info">
+        <span class="badge">Join Us</span>
+        <h2>Start Your Free Demo Class Today</h2>
+        <p>Fill out the form to schedule a physical campus visit in Bangalore or join our online session to explore courses.</p>
+        <div class="contact-details">
+          <div class="detail-item">
+            <span>📍</span>
+            <p><strong>Bangalore Campus:</strong> BTM Layout, Outer Ring Rd, Bangalore, KA, India</p>
+          </div>
+          <div class="detail-item">
+            <span>📞</span>
+            <p><strong>Phone:</strong> +91 80 1234 5678</p>
+          </div>
+          <div class="detail-item">
+            <span>✉️</span>
+            <p><strong>Email:</strong> support@tapacademy.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <h3>Request Course Syllabus</h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" required placeholder="Enter your full name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" required placeholder="Enter your email" />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" required placeholder="Enter 10 digit number" pattern="[0-9]{10}" />
+          </div>
+          <div class="form-group">
+            <label for="course">Interested Course</label>
+            <select id="course">
+              <option value="java">Java Full Stack Development</option>
+              <option value="python">Python Full Stack Development</option>
+              <option value="data">Data Analytics & Machine Learning</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="formSubmitBtn">Submit Request</button>
+        </form>
+        <p class="form-success" id="formSuccess"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand-col">
+        <img src="assets/logo.svg" alt="Tap Academy Logo" class="footer-logo" />
+        <p>India's leading job-oriented software training academy specializing in visual concept animated instruction.</p>
+      </div>
+      <div class="footer-links-col">
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="#courses">Java Full Stack Course</a></li>
+          <li><a href="#courses">Python Full Stack Course</a></li>
+          <li><a href="#courses">Data Analytics Program</a></li>
+          <li><a href="#courses">Data Structures Track</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Refund Policy</a></li>
+          <li><a href="../01-portfolio/index.html">← Back to Portfolio</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Tap Academy Clone. Educational Clone — Not Affiliated with Tap Academy.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
